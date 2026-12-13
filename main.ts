@@ -36,6 +36,12 @@ function main(): void {
   if (!lower.includes("closed in 2019")) {
     fail("line must keep the loyalty-card punchline");
   }
+  // Second pass after running it: the exact counts are the
+  // specificity that sells the voice, so guard them too.
+  if (!lower.includes("nine 2 a.m.")) fail("line must keep nine checkouts");
+  if (!lower.includes("three subscriptions")) {
+    fail("line must keep three subscriptions");
+  }
   if (!line.endsWith(".")) fail("line must end with a period");
 
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
