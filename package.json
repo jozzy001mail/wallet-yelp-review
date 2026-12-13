@@ -1,0 +1,1 @@
+{"description":"One line: a wallet's two-star Yelp review of its owner's spending","license":"MIT","main":"main.ts","name":"wallet-yelp-review","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
